@@ -14,4 +14,4 @@ COPY --from=builder /app/src ./src
 
 EXPOSE 8080
 
-CMD ["npm", "start"]
+CMD ["node", "src/server.js"]
